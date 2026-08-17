@@ -156,7 +156,8 @@ export default function ListaPage() {
                 </button>
                 
                 <div className="flex-1 min-w-0 z-10">
-                  <h4 className="text-sm font-medium text-gray-800 truncate">{item.producto.nombre}</h4>
+                  <a href={`/producto/${item.producto.id}`} className="block min-w-0 flex-1"><h4 className="text-sm font-semibold text-gray-900 truncate">{item.producto.nombre}</h4></a>
+
                   <p className="text-xs text-gray-500">
                     {item.producto.precio.toFixed(2)}€ {item.producto.tipo_venta === 'peso' ? '/kg' : '/ud'}
                   </p>
